@@ -1,0 +1,46 @@
+// 1. Navbar
+.navbar {
+  background: @color-white;
+  border-bottom: 1px solid @color-border;
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  &__inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  &__logo {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: @color-dark;
+  }
+
+  &__links {
+    display: flex;
+    gap: 2rem;
+
+    a {
+      color: @color-gray;
+      font-size: 0.95rem;
+      transition: color @transition;
+
+      &:hover { color: @color-primary; }
+    }
+  }
+
+  &__btn {
+    background: @color-primary;
+    color: @color-white;
+    padding: 0.5rem 1.25rem;
+    border-radius: @radius;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: opacity @transition;
+
+    &:hover { opacity: 0.85; }
+  }
+}

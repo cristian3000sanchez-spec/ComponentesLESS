@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LESS</title>
+  <link rel="stylesheet" href="Estilo/main.less" />
+</head>
+<body>
+
+  
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">Mi Sitio</a>
+      <nav class="navbar__links">
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a href="#contacto" class="navbar__btn">Empezar</a>
+    </div>
+  </header>
+
+
+  <!-- 2. HERO PANEL -->
+  <section class="hero">
+    <div class="container">
+      <h1 class="hero__title">
+        Bienvenido a <span>Mi Sitio</span>
+      </h1>
+      <p class="hero__subtitle">
+        Utilizando componentes LESS.
+      </p>
+      <div class="hero__actions">
+        <a href="#servicios" class="hero__btn hero__btn--primary">Ver servicios</a>
+        <a href="#nosotros"  class="hero__btn hero__btn--outline">Conocer más</a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 3. CARDS -->
+  <section class="cards" id="servicios">
+    <div class="container">
+      <h2 class="cards__title">Nuestros Servicios</h2>
+      <div class="cards__grid">
+
+        <div class="card">
+          <h3 class="card__title">Diseño</h3>
+          <p class="card__desc">Creando interfaces intuitivas y atractivas centradas en la experiencia del usuario.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card__title">Desarrollo</h3>
+          <p class="card__desc">Desarrollando sitios y aplicaciones web rápidas, seguras y escalables.</p>
+        </div>
+
+        <div class="card">
+          <h3 class="card__title">Marketing</h3>
+          <p class="card__desc">Estrategias digitales para conseguir más clientes.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section class="half-panel" id="nosotros">
+    <div class="container">
+      <div class="half-panel__inner">
+
+        <div class="half-panel__content">
+          <h2 class="half-panel__title">¿Quiénes somos?</h2>
+          <p class="half-panel__text">
+            Estudiante de la carrera de ICC, apasionados por el diseño y
+            desarrollo web. Nuestro objetivo es crear experiencias digitales que conecten a las personas con las marcas de manera significativa.
+          </p>
+          <a href="#contacto" class="half-panel__btn">Contáctanos</a>
+        </div>
+
+        <img
+          class="half-panel__image"
+          src="https://picsum/600/400"
+          alt="Equipo trabajando"
+        />
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- 5. FOOTER -->
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div>
+          <div class="footer__brand">Mi Sitio</div>
+          <p class="footer__desc">
+            Diseño y desarrollo web de calidad
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Servicios</h4>
+          <div class="footer__col-links">
+            <a href="#">Diseño UI/UX</a>
+            <a href="#">Desarrollo Web</a>
+            <a href="#">Marketing</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Empresa</h4>
+          <div class="footer__col-links">
+            <a href="#">Nosotros</a>
+            <a href="#">Blog</a>
+            <a href="#">Carreras</a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer__col-title">Contacto</h4>
+          <div class="footer__col-links">
+            <a href="#">contacto@contacto.com</a>
+            <a href="#">+504 000-0000</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2025 Mi Sitio. Todos los derechos reservados.</span>
+      ss</div>
+    </div>
+  </footer>
+
+</body>
+</html>

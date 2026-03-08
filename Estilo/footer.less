@@ -1,0 +1,61 @@
+// 5. Footer
+.footer {
+  background: @color-dark;
+  color: #9ca3af;
+  padding: 3rem 0 1.5rem;
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #374151;
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  &__brand {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: @color-white;
+    margin-bottom: 0.75rem;
+  }
+
+  &__desc {
+    font-size: 0.875rem;
+    line-height: 1.6;
+  }
+
+  &__col-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: @color-white;
+    margin-bottom: 1rem;
+  }
+
+  &__col-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+
+    a {
+      font-size: 0.875rem;
+      transition: color @transition;
+      &:hover { color: @color-white; }
+    }
+  }
+
+  &__bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 1.5rem;
+    font-size: 0.8rem;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+}

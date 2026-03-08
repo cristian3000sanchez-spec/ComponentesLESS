@@ -1,0 +1,49 @@
+// 2. Hero Panel
+.hero {
+  background: @color-light;
+  padding: 5rem 0;
+  text-align: center;
+
+  &__title {
+    font-size: clamp(2rem, 5vw, 3rem);
+    font-weight: 800;
+    color: @color-dark;
+    margin-bottom: 1rem;
+
+    span { color: @color-primary; }
+  }
+
+  &__subtitle {
+    font-size: 1.1rem;
+    color: @color-gray;
+    max-width: 540px;
+    margin: 0 auto 2rem;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  &__btn {
+    padding: 0.75rem 2rem;
+    border-radius: @radius;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all @transition;
+
+    &--primary {
+      background: @color-primary;
+      color: @color-white;
+      &:hover { opacity: 0.85; }
+    }
+
+    &--outline {
+      border: 2px solid @color-primary;
+      color: @color-primary;
+      &:hover { background: @color-primary; color: @color-white; }
+    }
+  }
+}
